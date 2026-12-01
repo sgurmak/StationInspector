@@ -2,7 +2,7 @@
 
 ## API 1: OpenRouteService (ORS)
 
-- **Base URL**: `https://api.openrouteservice.org/`
+- **Base URL**: `https://api.heigit.org/` (the old `api.openrouteservice.org` host was shut down on 2026-11-24 and answers `410 Gone`; same API key works on the new host)
 - **Auth**: API key in the `Authorization` header from `BuildConfig.ORS_API_KEY` (sourced from `local.properties` — not hardcoded)
 - **Timeouts**: connect 45s, read 45s
 - **Logging**: `HttpLoggingInterceptor.Level.BODY` **only in debug** (`BuildConfig.DEBUG`); `Level.NONE` in release so keys/payloads never hit Logcat
@@ -13,9 +13,9 @@
 
 | Method | Path | DTO | Purpose |
 |---|---|---|---|
-| `POST` | `v2/directions/driving-car` | `DirectionsRequest` → `DirectionsResponse` | Driving directions with encoded polyline geometry |
-| `POST` | `optimization` | `OptimizationRequest` → `OptimizationResponse` | VROOM-based route optimization (TSP solver) |
-| `GET` | `v2/geocode/search?text=` | — → `GeocodeResponse` | Geocode station names to lat/lon coordinates |
+| `POST` | `openrouteservice/v2/directions/driving-car` | `DirectionsRequest` → `DirectionsResponse` | Driving directions with encoded polyline geometry |
+| `POST` | `vroom/v0` | `OptimizationRequest` → `OptimizationResponse` | VROOM-based route optimization (TSP solver) |
+| `GET` | `pelias/v1/search?text=` | — → `GeocodeResponse` | Geocode station names to lat/lon coordinates |
 
 ### DTOs
 

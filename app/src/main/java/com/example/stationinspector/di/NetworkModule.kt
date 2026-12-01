@@ -17,7 +17,10 @@ import javax.inject.Singleton
 @InstallIn(SingletonComponent::class)
 object NetworkModule {
 
-    private const val BASE_URL = "https://api.openrouteservice.org/"
+    // api.openrouteservice.org was shut down on 2026-11-24 (it now answers
+    // 410 Gone). HeiGIT moved every ORS service under api.heigit.org, each
+    // with its own path prefix — see OrsApiService. Same API key.
+    internal const val BASE_URL = "https://api.heigit.org/"
 
     @Provides
     @Singleton

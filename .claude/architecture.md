@@ -54,7 +54,7 @@ All bindings `@Singleton` under `SingletonComponent`.
 ```
 SingletonComponent
 ├── AppModule          → WorkManager, MapyCzApi (Retrofit api.mapy.cz), MapyCzRepository
-├── NetworkModule      → OkHttpClient (ORS auth + DEBUG-gated logging), Retrofit (api.openrouteservice.org), OrsApiService
+├── NetworkModule      → OkHttpClient (ORS auth + DEBUG-gated logging), Retrofit (api.heigit.org), OrsApiService
 ├── DispatchersModule  → @IoDispatcher CoroutineDispatcher (Dispatchers.IO)
 └── DatabaseModule     → AppDatabase, the 5 DAOs, DataStore<Preferences>, Gson,
                          StationRepository, RouteRepository, PoiRepository,

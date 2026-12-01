@@ -5,7 +5,7 @@
 ## Контекст
 - Деталі: [.claude/api_network.md](../.claude/api_network.md).
 - Дві Retrofit-інстанси з різною авторизацією:
-  - **ORS** (`api.openrouteservice.org`) — `Authorization` header, інжектиться через `OkHttpClient` interceptor у [NetworkModule.kt:25-32](../app/src/main/java/com/example/stationinspector/di/NetworkModule.kt).
+  - **ORS** (`api.heigit.org`; старий `api.openrouteservice.org` вимкнено 2026-11-24) — `Authorization` header, інжектиться через `OkHttpClient` interceptor у [NetworkModule.kt:25-32](../app/src/main/java/com/example/stationinspector/di/NetworkModule.kt).
   - **Mapy.cz** (`api.mapy.cz`) — `apikey` query param, налаштовується в [AppModule.kt](../app/src/main/java/com/example/stationinspector/di/AppModule.kt).
 
 ## Файли
